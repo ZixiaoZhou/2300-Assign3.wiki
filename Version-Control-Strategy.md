@@ -1,8 +1,8 @@
-### 📜 Version Control Strategy: Why We Chose Git
+# 📜 Version Control Strategy: Why We Chose Git
 
 For this project, we chose Git as our version control tool. Git is a distributed version control system meaning multiple developers can work together optimally. 
 
-### 🔍 Why Git?
+# 🔍 Why Git?
 
 Here's why we opted for Git over other version control systems: 
 
